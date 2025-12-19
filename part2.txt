@@ -1,0 +1,37 @@
+1- difference between forEach and for...of:
+forEach تستخدم مع ال arrays  ومش بترجع قيم ولا يستخدم فيها break او continue
+for...of  بتشتغل مع ال arrays و strings و iterables ينفع نستخدم break  و continue وانسب للتحكم في اللوب
+
+2-Hoisting & Temporal Dead Zone (TDZ)
+Hoisting يستخدم لرفع تعريف المتغير اعلى الscope 
+console.log(x)
+var x=12
+(TDZ)هو الفترة بين بداية ال scope و تعريف المتغير ب let او coest استخدام المتغير قبل تعريفة يسبب error 
+console.log(y)
+let y=15
+
+
+3-difference between== and ===
+== loose equality بيقارن بعد تحويل النوع
+=== strict equality بيقارن بين القيمة والنوع
+
+
+4- try-catch and async operations
+try catch مهم جدا لانه بيمسك الاخطاء بدل ما البرنامج يقف ومهم في العمليات غير المتزامنة 
+try {
+  let x = y + 1;
+} catch (error) {
+  console.log(error);
+}
+async بتمنع انهيار التطبيق وبتساعد في التعامل مع الاخطاء
+async function getData() {
+  try {
+    let data = await fetch("url");
+  } catch (error) {
+    console.log("Error");
+  }
+}
+
+5- type conversion vs type coercion
+type conversion انت الي بتحول النوع بنفسك
+type coercion بتحول النوع لوحدها تلققائي من js
